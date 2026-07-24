@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Browse Doctors | MediCare+</title>
+  <meta name="description" content="Search and filter doctors by speciality, experience, rating, and consultation fee at MediCare+. Book instantly." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ───────────────────────────────────────── -->
+  <nav id="main-nav" role="navigation" aria-label="Main Navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand" aria-label="MediCare+ Home">
+        <div class="logo-icon" aria-hidden="true">➕</div>
+        <div>
+          MediCare<span style="color:var(--accent)">+</span>
+          <span class="brand-sub">HEALTHCARE</span>
+        </div>
+      </a>
+      <button id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      <ul id="nav-links" role="list">
+        <li><a href="index.html"    class="nav-link" id="nav-home">Home</a></li>
+        <li><a href="doctors.html"  class="nav-link" id="nav-doctors">Doctors</a></li>
+        <li><a href="booking.html"  class="nav-link" id="nav-booking">Book</a></li>
+        <li><a href="appointment-summary.html" class="nav-link" id="nav-summary">My Appointments</a></li>
+        <li><a href="booking.html"  class="nav-link nav-cta" id="nav-book-now">Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="page-wrapper">
+
+    <!-- ── Page Hero ─────────────────────────────────────── -->
+    <section class="doctors-page-hero" aria-labelledby="doctors-page-title">
+      <h1 id="doctors-page-title">Find Your Doctor</h1>
+      <p>Browse 18+ specialists across 7 departments. Search, filter, and book in seconds.</p>
+    </section>
+
+    <!-- ── Search & Sort Bar ─────────────────────────────── -->
+    <div class="search-filter-bar" role="search" aria-label="Doctor search and sort controls">
+      <div class="search-filter-inner">
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Search by name, speciality, or department…"
+            aria-label="Search doctors"
+            autocomplete="off"
+          />
+        </div>
+        <div class="sort-wrap">
+          <label for="sort-select" class="visually-hidden" style="position:absolute;overflow:hidden;clip:rect(0,0,0,0);width:1px;height:1px">Sort by</label>
+          <select id="sort-select" aria-label="Sort doctors">
+            <option value="name">Sort: Name</option>
+            <option value="rating">Sort: Rating</option>
+            <option value="experience">Sort: Experience</option>
+            <option value="fee-low">Sort: Fee (Low → High)</option>
+            <option value="fee-high">Sort: Fee (High → Low)</option>
+          </select>
+        </div>
+        <span class="result-meta" id="result-count" aria-live="polite">Loading…</span>
+      </div>
+    </div>
+
+    <!-- ── Department Filter ──────────────────────────────── -->
+    <div class="dept-filter-wrap" role="group" aria-label="Filter by department">
+      <div id="dept-filters">
+        <!-- Populated by doctorSearch.js -->
+      </div>
+    </div>
+
+    <!-- ── Doctor Grid ────────────────────────────────────── -->
+    <div class="doctors-main">
+      <div id="doctor-grid" role="list" aria-label="Doctor list">
+        <!-- Populated by doctorSearch.js -->
+      </div>
+
+      <!-- No Results State -->
+      <div id="no-results" role="status" aria-live="polite">
+        <div class="no-results-icon" aria-hidden="true">🔎</div>
+        <h3>No doctors found</h3>
+        <p>Try adjusting your search or selecting a different department.</p>
+        <button class="btn btn-outline" onclick="clearFilters()" style="margin-top:12px">Clear Filters</button>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ── Footer ────────────────────────────────────────────── -->
+  <footer role="contentinfo">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="doctors.html">Doctors</a>
+      <a href="booking.html">Book</a>
+      <a href="appointment-summary.html">My Appointments</a>
+    </div>
+    <p>© 2026 MediCare+ | iNeuBytes Web Development Internship — Task 2 | Course ID: WBINB10726</p>
+  </footer>
+
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/doctorsData.js"></script>
+  <script src="js/doctorSearch.js"></script>
+  <script src="js/script.js"></script>
+  <script>
+    function clearFilters() {
+      document.getElementById('search-input').value = '';
+      document.getElementById('sort-select').value = 'name';
+      // Click 'All' button
+      document.querySelector('.dept-btn[data-dept="all"]')?.click();
+    }
+
+    // Handle ?q= param from home search
+    window.addEventListener('DOMContentLoaded', function() {
+      const params = new URLSearchParams(window.location.search);
+      const q = params.get('q');
+      if (q) {
+        const input = document.getElementById('search-input');
+        if (input) {
+          input.value = q;
+          input.dispatchEvent(new Event('input'));
+        }
+      }
+    });
+  </script>
+</body>
+</html>

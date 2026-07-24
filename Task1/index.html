@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AuraCare Clinic — Premier Healthcare & Specialized Medical Services. Book doctor consultations and expert medical care online.">
+  <meta name="keywords" content="Healthcare, Clinic, Medical Services, Doctor Appointment, Cardiology, Neurology, Pediatrics, Orthopedics, AuraCare">
+  <title>AuraCare Clinic — Modern Healthcare & Specialist Medical Center</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- JavaScript Files -->
+  <script src="js/script.js" defer></script>
+  <script src="js/formValidation.js" defer></script>
+</head>
+<body>
+
+  <!-- ==========================================================================
+       SECTION 1: Navigation Bar (Sticky, Responsive with Mobile Hamburger)
+       ========================================================================== -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar" aria-label="Main Navigation">
+        <!-- Logo -->
+        <a href="#" class="logo">
+          <div class="logo-icon">
+            <i class="fas fa-heartpulse"></i>
+          </div>
+          <div>Aura<span>Care</span></div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <ul class="nav-menu">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#why-us" class="nav-link">Why Choose Us</a></li>
+          <li><a href="#doctors" class="nav-link">Doctors</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <!-- Right Header Action -->
+        <div class="nav-actions">
+          <a href="#appointment" class="btn btn-primary">
+            <i class="fas fa-calendar-check"></i> Book Appointment
+          </a>
+        </div>
+
+        <!-- Mobile Hamburger Button -->
+        <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+          <i class="fas fa-bars"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         SECTION 2: Hero Section (Headline + Call-to-Action)
+         ========================================================================== -->
+    <section id="hero" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-badge">
+              <i class="fas fa-shield-halved"></i> Accredited Multispecialty Clinic
+            </div>
+            <h1 class="hero-title">
+              Compassionate Care, <span>Advanced Healing</span>
+            </h1>
+            <p class="hero-description">
+              At AuraCare Clinic, we combine state-of-the-art medical technology with personalized treatment plans. Experience world-class healthcare designed around your family’s safety and well-being.
+            </p>
+            <div class="hero-buttons">
+              <a href="#appointment" class="btn btn-primary">
+                Book Consultation <i class="fas fa-arrow-right"></i>
+              </a>
+              <a href="#services" class="btn btn-secondary">
+                <i class="fas fa-stethoscope"></i> Explore Services
+              </a>
+            </div>
+
+            <!-- Key Stats -->
+            <div class="hero-stats">
+              <div class="stat-item">
+                <h3>15+</h3>
+                <p>Years Excellence</p>
+              </div>
+              <div class="stat-item">
+                <h3>50+</h3>
+                <p>Specialist Doctors</p>
+              </div>
+              <div class="stat-item">
+                <h3>25k+</h3>
+                <p>Happy Patients</p>
+              </div>
+              <div class="stat-item">
+                <h3>24/7</h3>
+                <p>Emergency Care</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-image-wrapper">
+            <div class="hero-image-card">
+              <img src="assets/images/hero_clinic.jpg" alt="AuraCare Modern Clinic Reception">
+            </div>
+            <!-- Floating Badge -->
+            <div class="floating-card">
+              <div class="floating-icon">
+                <i class="fas fa-user-doctor"></i>
+              </div>
+              <div class="floating-info">
+                <h4>Top Rated Clinic</h4>
+                <p>4.9 / 5 Star Patient Satisfaction</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 3: About the Clinic Section
+         ========================================================================== -->
+    <section id="about" class="about section-padding">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image-container">
+            <div class="about-image">
+              <img src="assets/images/about_clinic.jpg" alt="AuraCare Modern Facility Consultation Room">
+            </div>
+            <div class="about-badge">
+              <span>100%</span>
+              <small>Dedicated Care</small>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <span class="section-tag">About AuraCare Clinic</span>
+            <h2 class="section-title">Setting Standard in Modern Healthcare & Patient Wellness</h2>
+            <p class="about-text">
+              Founded with a mission to deliver accessible, high-precision healthcare, AuraCare Clinic brings together board-certified physicians, advanced diagnostic labs, and patient-centered treatment environments under one roof.
+            </p>
+
+            <div class="about-features">
+              <div class="feature-check">
+                <i class="fas fa-circle-check"></i> Board-Certified Specialists
+              </div>
+              <div class="feature-check">
+                <i class="fas fa-circle-check"></i> Modern Robotic & Laser Diagnostic Labs
+              </div>
+              <div class="feature-check">
+                <i class="fas fa-circle-check"></i> Seamless Online Booking & Tele-consult
+              </div>
+              <div class="feature-check">
+                <i class="fas fa-circle-check"></i> Zero Waiting Time Emergency Response
+              </div>
+            </div>
+
+            <a href="#contact" class="btn btn-secondary">
+              Contact Our Medical Team <i class="fas fa-phone-volume"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 4: Medical Services Section (Card Grid Layout)
+         ========================================================================== -->
+    <section id="services" class="services section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Medical Services</span>
+          <h2 class="section-title">Specialized Clinical Care Tailored For You</h2>
+          <p class="section-subtitle">Comprehensive medical treatments delivered by top specialists using cutting-edge medical technology.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service Card 1 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-heart-pulse"></i>
+            </div>
+            <h3 class="service-title">Cardiology Care</h3>
+            <p class="service-desc">Advanced cardiac diagnostics, ECG, echocardiograms, and preventive cardiovascular care programs.</p>
+            <a href="#appointment" class="service-link">
+              Book Department <i class="fas fa-chevron-right"></i>
+            </a>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-brain"></i>
+            </div>
+            <h3 class="service-title">Neurology Center</h3>
+            <p class="service-desc">Comprehensive brain and nerve treatments for stroke prevention, migraines, and spinal disorders.</p>
+            <a href="#appointment" class="service-link">
+              Book Department <i class="fas fa-chevron-right"></i>
+            </a>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-baby"></i>
+            </div>
+            <h3 class="service-title">Pediatric Health</h3>
+            <p class="service-desc">Gentle and attentive healthcare for newborn infants, kids, and adolescents including immunizations.</p>
+            <a href="#appointment" class="service-link">
+              Book Department <i class="fas fa-chevron-right"></i>
+            </a>
+          </div>
+
+          <!-- Service Card 4 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-bone"></i>
+            </div>
+            <h3 class="service-title">Orthopedics</h3>
+            <p class="service-desc">Joint replacement, fracture care, sports medicine, and minimal invasive spinal therapies.</p>
+            <a href="#appointment" class="service-link">
+              Book Department <i class="fas fa-chevron-right"></i>
+            </a>
+          </div>
+
+          <!-- Service Card 5 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-tooth"></i>
+            </div>
+            <h3 class="service-title">Dental Clinic</h3>
+            <p class="service-desc">Painless cosmetic dentistry, root canal therapy, orthodontics, and complete oral hygiene care.</p>
+            <a href="#appointment" class="service-link">
+              Book Department <i class="fas fa-chevron-right"></i>
+            </a>
+          </div>
+
+          <!-- Service Card 6 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-user-nurse"></i>
+            </div>
+            <h3 class="service-title">General Medicine</h3>
+            <p class="service-desc">Routine health checkups, chronic disease management, wellness screening, and flu treatment.</p>
+            <a href="#appointment" class="service-link">
+              Book Department <i class="fas fa-chevron-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 5: Why Choose Us Section
+         ========================================================================== -->
+    <section id="why-us" class="why-us section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Why Choose AuraCare</span>
+          <h2 class="section-title">Your Health & Safety Are Our Top Priorities</h2>
+          <p class="section-subtitle">Discover why thousands of families trust AuraCare Clinic for their primary and specialist medical needs.</p>
+        </div>
+
+        <div class="why-grid">
+          <!-- Why Card 1 -->
+          <div class="why-card">
+            <div class="why-icon">
+              <i class="fas fa-microscope"></i>
+            </div>
+            <h3 class="why-title">State-of-the-Art Tech</h3>
+            <p class="why-desc">Equipped with 4K imaging, digital pathology, and non-invasive laser surgical diagnostics.</p>
+          </div>
+
+          <!-- Why Card 2 -->
+          <div class="why-card">
+            <div class="why-icon">
+              <i class="fas fa-user-doctor"></i>
+            </div>
+            <h3 class="why-title">Expert Specialists</h3>
+            <p class="why-desc">Our team comprises internationally trained doctors with decades of clinical excellence.</p>
+          </div>
+
+          <!-- Why Card 3 -->
+          <div class="why-card">
+            <div class="why-icon">
+              <i class="fas fa-truck-medical"></i>
+            </div>
+            <h3 class="why-title">24/7 Emergency Support</h3>
+            <p class="why-desc">Round-the-clock emergency room access with fully equipped critical care transport.</p>
+          </div>
+
+          <!-- Why Card 4 -->
+          <div class="why-card">
+            <div class="why-icon">
+              <i class="fas fa-hand-holding-medical"></i>
+            </div>
+            <h3 class="why-title">Compassionate Care</h3>
+            <p class="why-desc">Patient-first philosophy focused on empathy, clear communication, and personalized comfort.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 6: Doctor Highlights Section
+         ========================================================================== -->
+    <section id="doctors" class="doctors section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Medical Experts</span>
+          <h2 class="section-title">Meet Our Leading Specialist Physicians</h2>
+          <p class="section-subtitle">Dedicated medical leaders committed to providing world-class diagnostic and clinical care.</p>
+        </div>
+
+        <div class="doctors-grid">
+          <!-- Doctor 1 -->
+          <div class="doctor-card">
+            <div class="doctor-image">
+              <img src="assets/images/doctor_1.jpg" alt="Dr. Sarah Jenkins - Senior Cardiologist">
+              <span class="doctor-dept-pill">Cardiology</span>
+            </div>
+            <div class="doctor-info">
+              <h3 class="doctor-name">Dr. Sarah Jenkins</h3>
+              <p class="doctor-specialty">MD, FACC — Senior Cardiologist</p>
+              <div class="doctor-meta">
+                <span><i class="fas fa-award"></i> 14 Yrs Exp</span>
+                <span class="doctor-rating"><i class="fas fa-star"></i> 4.9 (180+ Reviews)</span>
+              </div>
+              <button class="doctor-btn" data-dept="cardiology">
+                <i class="fas fa-calendar-plus"></i> Book with Dr. Sarah
+              </button>
+            </div>
+          </div>
+
+          <!-- Doctor 2 -->
+          <div class="doctor-card">
+            <div class="doctor-image">
+              <img src="assets/images/doctor_2.jpg" alt="Dr. Marcus Vance - Chief Neurologist">
+              <span class="doctor-dept-pill">Neurology</span>
+            </div>
+            <div class="doctor-info">
+              <h3 class="doctor-name">Dr. Marcus Vance</h3>
+              <p class="doctor-specialty">MD, PhD — Chief Neurologist</p>
+              <div class="doctor-meta">
+                <span><i class="fas fa-award"></i> 16 Yrs Exp</span>
+                <span class="doctor-rating"><i class="fas fa-star"></i> 4.95 (210+ Reviews)</span>
+              </div>
+              <button class="doctor-btn" data-dept="neurology">
+                <i class="fas fa-calendar-plus"></i> Book with Dr. Marcus
+              </button>
+            </div>
+          </div>
+
+          <!-- Doctor 3 -->
+          <div class="doctor-card">
+            <div class="doctor-image">
+              <img src="assets/images/doctor_3.jpg" alt="Dr. Robert Chen - Lead Pediatrician">
+              <span class="doctor-dept-pill">Pediatrics</span>
+            </div>
+            <div class="doctor-info">
+              <h3 class="doctor-name">Dr. Robert Chen</h3>
+              <p class="doctor-specialty">MD, FAAP — Lead Pediatrician</p>
+              <div class="doctor-meta">
+                <span><i class="fas fa-award"></i> 11 Yrs Exp</span>
+                <span class="doctor-rating"><i class="fas fa-star"></i> 4.88 (150+ Reviews)</span>
+              </div>
+              <button class="doctor-btn" data-dept="pediatrics">
+                <i class="fas fa-calendar-plus"></i> Book with Dr. Robert
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 7: Patient Testimonials Section
+         ========================================================================== -->
+    <section id="testimonials" class="testimonials section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Patient Stories</span>
+          <h2 class="section-title">What Our Patients Say About Us</h2>
+          <p class="section-subtitle">Real experiences and feedback from patients who restored their health at AuraCare Clinic.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-quote">
+              "The care I received from Dr. Sarah Jenkins and the cardiology team was exceptional. They took the time to explain my treatment step-by-step. Truly world-class experience!"
+            </p>
+            <div class="patient-info">
+              <div class="patient-avatar">EM</div>
+              <div class="patient-details">
+                <h4>Emily Miller</h4>
+                <p>Cardiology Patient</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-quote">
+              "AuraCare Clinic is top-notch! Clean facilities, friendly staff, and zero wait time. Booking appointments online was smooth and fast. Highly recommended!"
+            </p>
+            <div class="patient-info">
+              <div class="patient-avatar">JT</div>
+              <div class="patient-details">
+                <h4>James Taylor</h4>
+                <p>General Health Screening</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-quote">
+              "Dr. Robert Chen is wonderful with kids! My son felt completely comfortable during his allergy checkup. Thank you AuraCare for your gentle care!"
+            </p>
+            <div class="patient-info">
+              <div class="patient-avatar">SD</div>
+              <div class="patient-details">
+                <h4>Sophia Davis</h4>
+                <p>Pediatric Consultation</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 8: Appointment Enquiry Form Section (Validated via formValidation.js)
+         ========================================================================== -->
+    <section id="appointment" class="appointment section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Book Appointment</span>
+          <h2 class="section-title">Schedule Your Consultation Online</h2>
+          <p class="section-subtitle">Fill out the enquiry form below. Our care coordinator will confirm your preferred slot within 30 minutes.</p>
+        </div>
+
+        <div class="appointment-wrapper">
+          <!-- Alert / Toast Banner -->
+          <div id="formAlert" class="form-alert" role="alert"></div>
+
+          <form id="appointmentForm" novalidate>
+            <div class="form-grid">
+              <!-- Field 1: Patient Name -->
+              <div class="form-group">
+                <label for="fullName">Patient Name <span>*</span></label>
+                <input type="text" id="fullName" class="input-control" placeholder="e.g. John Doe">
+                <div id="errorFullName" class="error-message"></div>
+              </div>
+
+              <!-- Field 2: Email Address -->
+              <div class="form-group">
+                <label for="email">Email Address <span>*</span></label>
+                <input type="email" id="email" class="input-control" placeholder="e.g. john@example.com">
+                <div id="errorEmail" class="error-message"></div>
+              </div>
+
+              <!-- Field 3: Phone Number -->
+              <div class="form-group">
+                <label for="phone">Phone Number <span>*</span></label>
+                <input type="tel" id="phone" class="input-control" placeholder="e.g. +1 555-019-2834">
+                <div id="errorPhone" class="error-message"></div>
+              </div>
+
+              <!-- Field 4: Preferred Department Dropdown -->
+              <div class="form-group">
+                <label for="department">Preferred Department <span>*</span></label>
+                <select id="department" class="input-control">
+                  <option value="" disabled selected>Select Medical Department</option>
+                  <option value="cardiology">Cardiology Care</option>
+                  <option value="neurology">Neurology Center</option>
+                  <option value="pediatrics">Pediatric Health</option>
+                  <option value="orthopedics">Orthopedics</option>
+                  <option value="dental">Dental Clinic</option>
+                  <option value="general">General Medicine</option>
+                </select>
+                <div id="errorDepartment" class="error-message"></div>
+              </div>
+
+              <!-- Field 5: Message Box -->
+              <div class="form-group full-width">
+                <label for="message">Message Box / Symptom Details <span>*</span></label>
+                <textarea id="message" class="input-control" placeholder="Briefly describe your symptoms or preferred consultation date & time..."></textarea>
+                <div id="errorMessage" class="error-message"></div>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit-btn">
+              <i class="fas fa-paper-plane"></i> Submit Appointment Request
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 9: Contact Information Section
+         ========================================================================== -->
+    <section id="contact" class="contact section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Contact Information & Working Hours</h2>
+          <p class="section-subtitle">We are always available to answer your medical queries and schedule your clinic visits.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact 1 -->
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-location-dot"></i>
+            </div>
+            <h3>Clinic Address</h3>
+            <p>104 Health Boulevard, Suite 300,<br>Medical District, NY 10001</p>
+          </div>
+
+          <!-- Contact 2 -->
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-phone"></i>
+            </div>
+            <h3>Phone & Hotline</h3>
+            <p><a href="tel:+18005550199">General: +1 (800) 555-0199</a></p>
+            <p><a href="tel:+18005559911" style="color: var(--error-color); font-weight: 700;">Emergency: +1 (800) 555-9911</a></p>
+          </div>
+
+          <!-- Contact 3 -->
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <h3>Email Address</h3>
+            <p><a href="mailto:info@auracareclinic.com">info@auracareclinic.com</a></p>
+            <p><a href="mailto:appointments@auracareclinic.com">appointments@auracareclinic.com</a></p>
+          </div>
+
+          <!-- Contact 4 -->
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-clock"></i>
+            </div>
+            <h3>Working Hours</h3>
+            <p>Mon - Sat: 8:00 AM – 8:00 PM</p>
+            <p>Sunday: 9:00 AM – 4:00 PM</p>
+            <p><strong>Emergency ER: 24 / 7 Open</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 10: Google Maps Integration (Embedded Iframe)
+         ========================================================================== -->
+    <section class="map-section">
+      <div class="container">
+        <div class="map-container">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.617541249767!2d-73.98566442342805!3d40.74844097138769!2m3!1f0!0f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="AuraCare Clinic Google Maps Location">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       SECTION 11: Footer
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Info -->
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <div class="logo-icon">
+              <i class="fas fa-heartpulse"></i>
+            </div>
+            <div>Aura<span>Care</span></div>
+          </a>
+          <p>Providing compassionate, tech-forward healthcare for individuals and families. Your health is our highest priority.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About Clinic</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#doctors">Our Specialists</a></li>
+          </ul>
+        </div>
+
+        <!-- Medical Departments -->
+        <div class="footer-column">
+          <h4>Departments</h4>
+          <ul class="footer-links">
+            <li><a href="#services">Cardiology Care</a></li>
+            <li><a href="#services">Neurology Center</a></li>
+            <li><a href="#services">Pediatric Health</a></li>
+            <li><a href="#services">Orthopedics Care</a></li>
+            <li><a href="#services">Dental Clinic</a></li>
+          </ul>
+        </div>
+
+        <!-- Working Hours & Contact -->
+        <div class="footer-column footer-hours">
+          <h4>Emergency Contact</h4>
+          <p><i class="fas fa-phone-volume" style="color: var(--primary);"></i> <strong>24/7 ER:</strong> +1 (800) 555-9911</p>
+          <p><i class="fas fa-clock" style="color: var(--secondary);"></i> <strong>Mon - Sat:</strong> 8am - 8pm</p>
+          <p><i class="fas fa-location-dot" style="color: var(--primary);"></i> 104 Health Blvd, NY 10001</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 AuraCare Clinic. All Rights Reserved. Course ID: WBINB10726 (iNeuBytes Internship).</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Appointment | MediCare+</title>
+  <meta name="description" content="Book an appointment with your chosen doctor at MediCare+. Select date, time slot, and confirm your appointment securely." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ───────────────────────────────────────── -->
+  <nav id="main-nav" role="navigation" aria-label="Main Navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand" aria-label="MediCare+ Home">
+        <div class="logo-icon" aria-hidden="true">➕</div>
+        <div>
+          MediCare<span style="color:var(--accent)">+</span>
+          <span class="brand-sub">HEALTHCARE</span>
+        </div>
+      </a>
+      <button id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      <ul id="nav-links" role="list">
+        <li><a href="index.html"    class="nav-link" id="nav-home">Home</a></li>
+        <li><a href="doctors.html"  class="nav-link" id="nav-doctors">Doctors</a></li>
+        <li><a href="booking.html"  class="nav-link" id="nav-booking">Book</a></li>
+        <li><a href="appointment-summary.html" class="nav-link" id="nav-summary">My Appointments</a></li>
+        <li><a href="booking.html"  class="nav-link nav-cta" id="nav-book-now">Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="page-wrapper">
+
+    <!-- ── Hero ──────────────────────────────────────────── -->
+    <section class="booking-page-hero" aria-labelledby="booking-title">
+      <h1 id="booking-title">📅 Book an Appointment</h1>
+      <p>Fill in your details, choose a doctor, select a slot — done!</p>
+    </section>
+
+    <div class="booking-wrapper">
+      <!-- Back link -->
+      <a href="doctors.html" class="back-link" style="display:inline-flex;align-items:center;gap:6px;margin-bottom:24px;color:var(--primary);font-weight:500;font-size:.9rem">← Back to Doctors</a>
+
+      <form id="booking-form" novalidate class="booking-form-card" aria-label="Appointment booking form">
+
+        <!-- ── 1. Patient Details ─────────────────────────── -->
+        <fieldset class="form-section">
+          <legend class="form-section-title">👤 Patient Details</legend>
+          <div class="form-grid">
+
+            <div class="form-group">
+              <label class="form-label" for="patient-name">Full Name <span class="required">*</span></label>
+              <input
+                class="form-input"
+                type="text"
+                id="patient-name"
+                name="patient-name"
+                placeholder="e.g. Ravi Kumar"
+                autocomplete="name"
+                aria-required="true"
+                aria-describedby="patient-name-error"
+              />
+              <span class="error-msg" id="patient-name-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="patient-age">Age <span class="required">*</span></label>
+              <input
+                class="form-input"
+                type="number"
+                id="patient-age"
+                name="patient-age"
+                placeholder="e.g. 32"
+                min="1" max="120"
+                aria-required="true"
+                aria-describedby="patient-age-error"
+              />
+              <span class="error-msg" id="patient-age-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="patient-gender">Gender <span class="required">*</span></label>
+              <select
+                class="form-input"
+                id="patient-gender"
+                name="patient-gender"
+                aria-required="true"
+                aria-describedby="patient-gender-error"
+              >
+                <option value="">— Select Gender —</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+                <option value="prefer-not-to-say">Prefer not to say</option>
+              </select>
+              <span class="error-msg" id="patient-gender-error" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="patient-phone">Mobile Number <span class="required">*</span></label>
+              <input
+                class="form-input"
+                type="tel"
+                id="patient-phone"
+                name="patient-phone"
+                placeholder="10-digit mobile number"
+                autocomplete="tel"
+                maxlength="10"
+                pattern="[6-9][0-9]{9}"
+                aria-required="true"
+                aria-describedby="patient-phone-error"
+              />
+              <span class="error-msg" id="patient-phone-error" role="alert"></span>
+            </div>
+
+            <div class="form-group form-grid-full">
+              <label class="form-label" for="patient-email">Email Address <span style="color:var(--text-muted);font-weight:400">(optional)</span></label>
+              <input
+                class="form-input"
+                type="email"
+                id="patient-email"
+                name="patient-email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                aria-describedby="patient-email-error"
+              />
+              <span class="error-msg" id="patient-email-error" role="alert"></span>
+            </div>
+
+          </div>
+        </fieldset>
+
+        <!-- ── 2. Select Doctor ────────────────────────────── -->
+        <fieldset class="form-section">
+          <legend class="form-section-title">🩺 Select Doctor</legend>
+
+          <div class="form-group">
+            <label class="form-label" for="doctor-select">Doctor <span class="required">*</span></label>
+            <select
+              class="form-input"
+              id="doctor-select"
+              name="doctor-select"
+              aria-required="true"
+              aria-describedby="doctor-select-error"
+            >
+              <!-- Populated by booking.js -->
+            </select>
+            <span class="error-msg" id="doctor-select-error" role="alert"></span>
+          </div>
+
+          <!-- Selected doctor info card -->
+          <div id="selected-doctor-info" aria-live="polite" aria-label="Selected doctor information">
+            <!-- Populated by booking.js -->
+          </div>
+        </fieldset>
+
+        <!-- ── 3. Date & Time ──────────────────────────────── -->
+        <fieldset class="form-section" id="date-slot-row">
+          <legend class="form-section-title">📅 Select Date &amp; Time</legend>
+
+          <div class="form-group" style="max-width:320px">
+            <label class="form-label" for="appointment-date">Appointment Date <span class="required">*</span></label>
+            <input
+              class="form-input"
+              type="date"
+              id="appointment-date"
+              name="appointment-date"
+              aria-required="true"
+              aria-describedby="appointment-date-error"
+            />
+            <span class="error-msg" id="appointment-date-error" role="alert"></span>
+          </div>
+
+          <!-- Time Slots -->
+          <div id="slot-row">
+            <p class="form-label" style="margin-top:18px;margin-bottom:8px">
+              Time Slot <span class="required">*</span>
+            </p>
+            <div id="time-slots-container" role="group" aria-label="Available time slots">
+              <!-- Populated by booking.js -->
+            </div>
+            <span class="error-msg" id="slot-error" role="alert"></span>
+          </div>
+        </fieldset>
+
+        <!-- ── 4. Reason ───────────────────────────────────── -->
+        <fieldset class="form-section">
+          <legend class="form-section-title">📝 Reason for Visit <span style="font-weight:400;font-size:.85rem;color:var(--text-muted)">(optional)</span></legend>
+          <div class="form-group">
+            <label class="form-label" for="visit-reason">Brief description of your concern</label>
+            <textarea
+              class="form-input"
+              id="visit-reason"
+              name="visit-reason"
+              placeholder="e.g. Chest pain, routine check-up, follow-up…"
+              rows="3"
+              aria-describedby="visit-reason-error"
+            ></textarea>
+            <span class="error-msg" id="visit-reason-error" role="alert"></span>
+          </div>
+        </fieldset>
+
+        <!-- ── Submit ──────────────────────────────────────── -->
+        <div class="submit-wrap">
+          <a href="doctors.html" class="btn btn-ghost">Cancel</a>
+          <button
+            type="submit"
+            id="submit-booking"
+            class="btn btn-primary submit-btn"
+            aria-label="Confirm appointment booking"
+          >
+            ✅ Confirm Appointment
+          </button>
+        </div>
+
+      </form>
+    </div>
+
+  </main>
+
+  <!-- ── Footer ────────────────────────────────────────────── -->
+  <footer role="contentinfo">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="doctors.html">Doctors</a>
+      <a href="booking.html">Book</a>
+      <a href="appointment-summary.html">My Appointments</a>
+    </div>
+    <p>© 2026 MediCare+ | iNeuBytes Web Development Internship — Task 2 | Course ID: WBINB10726</p>
+  </footer>
+
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/doctorsData.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

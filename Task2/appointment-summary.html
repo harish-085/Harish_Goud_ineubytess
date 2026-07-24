@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Appointment Confirmation | MediCare+</title>
+  <meta name="description" content="Your appointment at MediCare+ has been confirmed. View your appointment summary and booking history." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ───────────────────────────────────────── -->
+  <nav id="main-nav" role="navigation" aria-label="Main Navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand" aria-label="MediCare+ Home">
+        <div class="logo-icon" aria-hidden="true">➕</div>
+        <div>
+          MediCare<span style="color:var(--accent)">+</span>
+          <span class="brand-sub">HEALTHCARE</span>
+        </div>
+      </a>
+      <button id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      <ul id="nav-links" role="list">
+        <li><a href="index.html"    class="nav-link" id="nav-home">Home</a></li>
+        <li><a href="doctors.html"  class="nav-link" id="nav-doctors">Doctors</a></li>
+        <li><a href="booking.html"  class="nav-link" id="nav-booking">Book</a></li>
+        <li><a href="appointment-summary.html" class="nav-link" id="nav-summary">My Appointments</a></li>
+        <li><a href="booking.html"  class="nav-link nav-cta" id="nav-book-now">Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="page-wrapper">
+
+    <!-- ── Hero ──────────────────────────────────────────── -->
+    <section class="summary-page-hero" aria-labelledby="summary-title">
+      <h1 id="summary-title">My Appointments</h1>
+      <p>View your latest appointment confirmation and full booking history.</p>
+    </section>
+
+    <div class="summary-wrapper">
+
+      <!-- ── Confirmation Card ──────────────────────────── -->
+      <section aria-labelledby="confirmation-heading">
+        <h2 id="confirmation-heading" style="margin-bottom:20px;font-size:1.3rem;color:var(--text-secondary);font-weight:600">
+          Latest Appointment
+        </h2>
+        <div id="confirmation-card" aria-live="polite">
+          <!-- Populated by appointmentSummary.js -->
+          <div class="empty-state">
+            <div class="empty-icon" aria-hidden="true">⏳</div>
+            <p>Loading…</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Appointment History ────────────────────────── -->
+      <section class="history-section" aria-labelledby="history-heading">
+        <div class="history-section-header">
+          <h2 id="history-heading">Appointment History</h2>
+          <span id="history-count" aria-label="Total appointments">0</span>
+        </div>
+        <div id="history-list" aria-live="polite" aria-label="Past appointments">
+          <!-- Populated by appointmentSummary.js -->
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- ── Footer ────────────────────────────────────────────── -->
+  <footer role="contentinfo">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="doctors.html">Doctors</a>
+      <a href="booking.html">Book</a>
+      <a href="appointment-summary.html">My Appointments</a>
+    </div>
+    <p>© 2026 MediCare+ | iNeuBytes Web Development Internship — Task 2 | Course ID: WBINB10726</p>
+  </footer>
+
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+  <button id="print-btn" style="display:none">Print</button>
+
+  <script src="js/doctorsData.js"></script>
+  <script src="js/appointmentSummary.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
